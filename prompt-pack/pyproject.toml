@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-pack"
+version = "1.0.0"
+description = "Pack an entire project into a single LLM-optimized prompt"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+keywords = ["llm", "prompt", "cli", "context", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Documentation",
+]
+
+[project.scripts]
+prompt-pack = "prompt_pack.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prompt_pack*"]

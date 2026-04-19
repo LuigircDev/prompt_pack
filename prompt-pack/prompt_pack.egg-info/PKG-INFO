@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: prompt-pack
+Version: 1.0.0
+Summary: Pack an entire project into a single LLM-optimized prompt
+License: MIT
+Keywords: llm,prompt,cli,context,ai
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: Software Development :: Documentation
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+
+# prompt-pack
+
+Command line tool that packs an entire project into a single LLM-optimized prompt. It walks the file tree, respects `.gitignore`, excludes binaries and irrelevant files, and generates a single block of text ready to paste into a chat with a language model.
+
+No external dependencies. Python 3.7+ standard library only.
+
+
+## Problem it solves
+
+When using a corporate chat to communicate with an LLM and there is no way to connect your repository, you need to pass the project context manually. Copying files one by one is slow and error prone. This tool automates that process by generating a single text with the project structure and the content of every file.
+
+
+## Installation
+
+From the project directory:
+
+```bash
+pip install .

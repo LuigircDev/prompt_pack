@@ -1,0 +1,2 @@
+[console_scripts]
+prompt-pack = prompt_pack.cli:main
